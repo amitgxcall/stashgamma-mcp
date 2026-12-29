@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.stashgamma/options-analyzer",
+  "title": "StashGamma QQQ Options Analyzer",
+  "description": "Analyze a QQQ options trade: payoff, breakevens, implied vs 20-year empirical odds. No API key.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.stashgamma.com/options-analyzer-mcp",
+  "repository": {
+    "url": "https://github.com/amitgxcall/stashgamma-mcp",
+    "source": "github",
+    "subfolder": "servers/options-analyzer"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.stashgamma.com/api/options-analyzer/mcp"
+    }
+  ]
+}

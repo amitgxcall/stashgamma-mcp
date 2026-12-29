@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "stashgamma-eod": {
+      "type": "http",
+      "url": "https://www.stashgamma.com/api/dataapi/mcp",
+      "headers": { "X-Api-Key": "YOUR_API_KEY" }
+    },
+    "stashgamma-options": {
+      "type": "http",
+      "url": "https://www.stashgamma.com/api/options-analyzer/mcp"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.stashgamma/eod-stock-data",
+  "title": "StashGamma EOD Stock Data",
+  "description": "U.S. stock end-of-day OHLCV (daily to yearly bars), QQQ options analyzer, portfolio. Free API key.",
+  "version": "1.3.1",
+  "websiteUrl": "https://www.stashgamma.com/mcp-stock-data-api",
+  "repository": {
+    "url": "https://github.com/amitgxcall/stashgamma-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.stashgamma.com/api/dataapi/mcp",
+      "headers": [
+        {
+          "name": "X-Api-Key",
+          "description": "StashGamma Developer API key (free, no card) from https://www.stashgamma.com/profile?tab=developer",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
